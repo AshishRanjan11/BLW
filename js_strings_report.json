@@ -1,0 +1,262 @@
+{
+  "animations.js": [
+    {
+      "val": "${x}px",
+      "line": 72
+    },
+    {
+      "val": "${y}px",
+      "line": 73
+    }
+  ],
+  "gallery.js": [
+    {
+      "val": "opacity 0.4s ease",
+      "line": 26
+    },
+    {
+      "val": "albumLabel",
+      "line": 41
+    },
+    {
+      "val": "gallery.lightbox_label",
+      "line": 41
+    },
+    {
+      "val": "Image %1 of %2",
+      "line": 41
+    },
+    {
+      "val": "resizeDuration",
+      "line": 46
+    },
+    {
+      "val": "wrapAround",
+      "line": 47
+    },
+    {
+      "val": "fadeDuration",
+      "line": 48
+    },
+    {
+      "val": "imageFadeDuration",
+      "line": 49
+    },
+    {
+      "val": "videoPlayerModal",
+      "line": 59
+    },
+    {
+      "val": "hidden.bs.modal",
+      "line": 74
+    }
+  ],
+  "language.js": [
+    {
+      "val": "Failed to load script: ${src}",
+      "line": 10
+    },
+    {
+      "val": "assets/vendor/i18next/i18next.min.js",
+      "line": 18
+    },
+    {
+      "val": "assets/vendor/jquery-i18next/jquery-i18next.min.js",
+      "line": 19
+    },
+    {
+      "val": "src/i18n/index.js",
+      "line": 20
+    },
+    {
+      "val": "Failed to initialize i18n system scripts:",
+      "line": 22
+    }
+  ],
+  "main.js": [
+    {
+      "val": "common.font_decreased",
+      "line": 19
+    },
+    {
+      "val": "common.font_decreased_desc",
+      "line": 19
+    },
+    {
+      "val": "The website text size has been set to Small.",
+      "line": 19
+    },
+    {
+      "val": "common.font_reset",
+      "line": 27
+    },
+    {
+      "val": "common.font_reset_desc",
+      "line": 27
+    },
+    {
+      "val": "The website text size has been reset to Normal.",
+      "line": 27
+    },
+    {
+      "val": "common.font_increased",
+      "line": 35
+    },
+    {
+      "val": "common.font_increased_desc",
+      "line": 35
+    },
+    {
+      "val": "The website text size has been set to Large.",
+      "line": 35
+    },
+    {
+      "val": "common.high_contrast",
+      "line": 56
+    },
+    {
+      "val": "<i class=\"bi bi-brightness-high\"></i> <span data-i18n=\"common.normal_contrast\">${t('common.normal_contrast', 'Normal Contrast')}</span>",
+      "line": 57
+    },
+    {
+      "val": "common.normal_contrast",
+      "line": 59
+    },
+    {
+      "val": "<i class=\"bi bi-eye\"></i> <span data-i18n=\"common.high_contrast\">${t('common.high_contrast', 'High Contrast')}</span>",
+      "line": 60
+    },
+    {
+      "val": "<i class=\"bi bi-brightness-high\"></i> <span data-i18n=\"common.normal_contrast\">${t('common.normal_contrast', 'Normal Contrast')}</span>",
+      "line": 68
+    },
+    {
+      "val": "contactForm",
+      "line": 84
+    },
+    {
+      "val": "contact.toast_title",
+      "line": 99
+    },
+    {
+      "val": "contact.toast_desc",
+      "line": 100
+    },
+    {
+      "val": "Thank you! Your message has been logged. Support ID: #",
+      "line": 100
+    },
+    {
+      "val": "jobApplyForm",
+      "line": 107
+    },
+    {
+      "val": "applyJobModal",
+      "line": 119
+    },
+    {
+      "val": "applyName",
+      "line": 125
+    },
+    {
+      "val": "applyName",
+      "line": 125
+    },
+    {
+      "val": "applyEmail",
+      "line": 126
+    },
+    {
+      "val": "applyEmail",
+      "line": 126
+    },
+    {
+      "val": "recruitment.success_title",
+      "line": 127
+    },
+    {
+      "val": "Application Submitted!",
+      "line": 127
+    },
+    {
+      "val": "recruitment.success_message",
+      "line": 128
+    },
+    {
+      "val": "Thank you, {{name}}! Your application has been logged. Our HR team will reach out at {{email}}.",
+      "line": 128
+    },
+    {
+      "val": "{{name}}",
+      "line": 129
+    },
+    {
+      "val": "{{email}}",
+      "line": 130
+    },
+    {
+      "val": "toast-container position-fixed bottom-0 end-0 p-3",
+      "line": 144
+    },
+    {
+      "val": "bi-check-circle-fill text-success",
+      "line": 151
+    },
+    {
+      "val": "bi-exclamation-triangle-fill text-danger",
+      "line": 151
+    },
+    {
+      "val": "bi-info-circle-fill text-primary",
+      "line": 151
+    },
+    {
+      "val": "${toastId}",
+      "line": 154
+    },
+    {
+      "val": "toast align-items-center bg-white border ${borderClass} rounded-3",
+      "line": 154
+    },
+    {
+      "val": "toast-body d-flex align-items-start gap-2",
+      "line": 156
+    },
+    {
+      "val": "bi ${iconClass} fs-5 mt-1",
+      "line": 157
+    },
+    {
+      "val": "font-size: 13px;",
+      "line": 160
+    },
+    {
+      "val": "Close",
+      "line": 163
+    },
+    {
+      "val": "hidden.bs.modal",
+      "line": 175
+    }
+  ],
+  "navbar.js": [
+    {
+      "val": "var(--shadow-lg)",
+      "line": 10
+    },
+    {
+      "val": "var(--shadow-md)",
+      "line": 15
+    }
+  ],
+  "slider.js": [
+    {
+      "val": "common.play_slider",
+      "line": 47
+    },
+    {
+      "val": "common.pause_slider",
+      "line": 52
+    }
+  ]
+}

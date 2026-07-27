@@ -1,0 +1,90 @@
+[
+  {
+    "key": "index.pdf_2_4_mb",
+    "val": "PDF (2.4 MB)"
+  },
+  {
+    "key": "index.pdf_312_kb",
+    "val": "PDF (312 KB)"
+  },
+  {
+    "key": "index.pdf_1_2_mb",
+    "val": "PDF (1.2 MB)"
+  },
+  {
+    "key": "index.pdf_482_kb",
+    "val": "PDF (482 KB)"
+  },
+  {
+    "key": "downloads.size_2_1_mb_pdf",
+    "val": "Size: 2.1 MB | PDF"
+  },
+  {
+    "key": "downloads.842_kb_pdf",
+    "val": ": 842 KB | PDF"
+  },
+  {
+    "key": "downloads.1_2_mb_pdf",
+    "val": ": 1.2 MB | PDF"
+  },
+  {
+    "key": "downloads.482_kb_pdf",
+    "val": ": 482 KB | PDF"
+  },
+  {
+    "key": "department-details.t_common_tel_tel_off_tel",
+    "val": "${t('common.tel', 'Tel')}: ${off.tel}"
+  },
+  {
+    "key": "department-details.off_title",
+    "val": "${off.title}"
+  },
+  {
+    "key": "department-details.off_name",
+    "val": "${off.name}"
+  },
+  {
+    "key": "department-details.t_common_download_pdf_download",
+    "val": "${t('common.download_pdf', 'Download')}"
+  },
+  {
+    "key": "department-details.t_news_lbl_pub_uploaded_file_date_t_tender_de",
+    "val": "${t('news.lbl_pub', 'Uploaded')}: ${file.date} | ${t('tender_details.lbl_value', 'Size')}: ${file.size}"
+  },
+  {
+    "key": "department-details.file_title",
+    "val": "${file.title}"
+  },
+  {
+    "key": "department-details.item",
+    "val": "${item}"
+  },
+  {
+    "key": "department-details.offcontainer_innerhtml",
+    "val": "';\n          offContainer.innerHTML += `"
+  },
+  {
+    "key": "tender-details.attr_t_common_download_pdf_download_document",
+    "val": "${t('common.download_pdf', 'Download Document')}"
+  },
+  {
+    "key": "tender-details.pdf_doc_size",
+    "val": "PDF (${doc.size})"
+  },
+  {
+    "key": "tender-details.attr_doc_name",
+    "val": "${doc.name}"
+  },
+  {
+    "key": "tender-details.doc_name",
+    "val": "${doc.name}"
+  },
+  {
+    "key": "tender-details.attr_cris_and_sms_inquiry_logo",
+    "val": "CRIS and SMS Inquiry Logo"
+  },
+  {
+    "key": "tender-details.attr_ministry_of_railways_portal",
+    "val": "Ministry of Railways Portal"
+  }
+]

@@ -1,0 +1,1366 @@
+{
+  "dates": [
+    {
+      "key": "index.30_jun_2026",
+      "val": "30 Jun 2026"
+    },
+    {
+      "key": "index.09_jul_2026",
+      "val": "09 Jul 2026"
+    },
+    {
+      "key": "index.12_jul_2026",
+      "val": "12 Jul 2026"
+    },
+    {
+      "key": "index.15_jul_2026",
+      "val": "15 Jul 2026"
+    }
+  ],
+  "pdfs": [
+    {
+      "key": "downloads.size_2_1_mb_pdf",
+      "val": "Size: 2.1 MB | PDF"
+    },
+    {
+      "key": "downloads.842_kb_pdf",
+      "val": ": 842 KB | PDF"
+    },
+    {
+      "key": "downloads.1_2_mb_pdf",
+      "val": ": 1.2 MB | PDF"
+    },
+    {
+      "key": "downloads.482_kb_pdf",
+      "val": ": 482 KB | PDF"
+    },
+    {
+      "key": "index.pdf_2_4_mb",
+      "val": "PDF (2.4 MB)"
+    },
+    {
+      "key": "index.pdf_312_kb",
+      "val": "PDF (312 KB)"
+    },
+    {
+      "key": "index.pdf_1_2_mb",
+      "val": "PDF (1.2 MB)"
+    },
+    {
+      "key": "index.pdf_482_kb",
+      "val": "PDF (482 KB)"
+    }
+  ],
+  "shortWords": [
+    {
+      "key": "common.active",
+      "val": "Active"
+    },
+    {
+      "key": "404.view",
+      "val": "View"
+    },
+    {
+      "key": "404.active_tenders",
+      "val": "Active Tenders"
+    },
+    {
+      "key": "common.search",
+      "val": "Search"
+    },
+    {
+      "key": "404.404_error",
+      "val": "404 Error"
+    },
+    {
+      "key": "404.attr_breadcrumb",
+      "val": "breadcrumb"
+    },
+    {
+      "key": "404.attr_indian_railways_logo",
+      "val": "Indian Railways Logo"
+    },
+    {
+      "key": "404.attr_select_hindi_language",
+      "val": "Select Hindi language"
+    },
+    {
+      "key": "404.attr_select_english_language",
+      "val": "Select English language"
+    },
+    {
+      "key": "common.en",
+      "val": "🇬🇧 EN"
+    },
+    {
+      "key": "404.attr_language_selector",
+      "val": "Language Selector"
+    },
+    {
+      "key": "about.active_tenders",
+      "val": "Active Tenders"
+    },
+    {
+      "key": "about.our_mission",
+      "val": "Our Mission"
+    },
+    {
+      "key": "about.our_vision",
+      "val": "Our Vision"
+    },
+    {
+      "key": "about.renamed_to_blw",
+      "val": "Renamed to BLW"
+    },
+    {
+      "key": "about.foundation_laid",
+      "val": "Foundation Laid"
+    },
+    {
+      "key": "about.journey_heritage",
+      "val": "Journey & Heritage"
+    },
+    {
+      "key": "about.us",
+      "val": "Us"
+    },
+    {
+      "key": "about.attr_breadcrumb",
+      "val": "breadcrumb"
+    },
+    {
+      "key": "about.attr_toggle_navigation",
+      "val": "Toggle navigation"
+    },
+    {
+      "key": "about.attr_indian_railways_logo",
+      "val": "Indian Railways Logo"
+    },
+    {
+      "key": "about.attr_select_hindi_language",
+      "val": "Select Hindi language"
+    },
+    {
+      "key": "about.attr_select_english_language",
+      "val": "Select English language"
+    },
+    {
+      "key": "about.attr_language_selector",
+      "val": "Language Selector"
+    },
+    {
+      "key": "contact.active_tenders",
+      "val": "Active Tenders"
+    },
+    {
+      "key": "contact.publicrelation_blw_railnet_gov_in",
+      "val": ": publicrelation@blw.railnet.gov.in"
+    },
+    {
+      "key": "contact.pcmm_blw_railnet_gov_in",
+      "val": ": pcmm@blw.railnet.gov.in"
+    },
+    {
+      "key": "contact.us",
+      "val": "Us"
+    },
+    {
+      "key": "contact.attr_breadcrumb",
+      "val": "breadcrumb"
+    },
+    {
+      "key": "contact.attr_indian_railways_logo",
+      "val": "Indian Railways Logo"
+    },
+    {
+      "key": "contact.attr_select_hindi_language",
+      "val": "Select Hindi language"
+    },
+    {
+      "key": "contact.attr_select_english_language",
+      "val": "Select English language"
+    },
+    {
+      "key": "contact.attr_language_selector",
+      "val": "Language Selector"
+    },
+    {
+      "key": "department-details.t_common_tel_tel_off_tel",
+      "val": "${t('common.tel', 'Tel')}: ${off.tel}"
+    },
+    {
+      "key": "department-details.t_common_email_email_off_email",
+      "val": "${t('common.email', 'Email')}: ${off.email}"
+    },
+    {
+      "key": "department-details.off_title",
+      "val": "${off.title}"
+    },
+    {
+      "key": "department-details.off_name",
+      "val": "${off.name}"
+    },
+    {
+      "key": "department-details.t_common_download_pdf_download",
+      "val": "${t('common.download_pdf', 'Download')}"
+    },
+    {
+      "key": "department-details.file_title",
+      "val": "${file.title}"
+    },
+    {
+      "key": "department-details.item",
+      "val": "${item}"
+    },
+    {
+      "key": "department-details.active_tenders",
+      "val": "Active Tenders"
+    },
+    {
+      "key": "department-details.mechanical_department",
+      "val": "Mechanical Department"
+    },
+    {
+      "key": "department-details.manufacturing_division",
+      "val": "Manufacturing Division"
+    },
+    {
+      "key": "department-details.department_details",
+      "val": "Department Details"
+    },
+    {
+      "key": "department-details.attr_breadcrumb",
+      "val": "breadcrumb"
+    },
+    {
+      "key": "department-details.attr_indian_railways_logo",
+      "val": "Indian Railways Logo"
+    },
+    {
+      "key": "department-details.attr_select_hindi_language",
+      "val": "Select Hindi language"
+    },
+    {
+      "key": "department-details.attr_select_english_language",
+      "val": "Select English language"
+    },
+    {
+      "key": "department-details.attr_language_selector",
+      "val": "Language Selector"
+    },
+    {
+      "key": "departments.active_tenders",
+      "val": "Active Tenders"
+    },
+    {
+      "key": "departments.attr_breadcrumb",
+      "val": "breadcrumb"
+    },
+    {
+      "key": "departments.press_releases",
+      "val": "Press Releases"
+    },
+    {
+      "key": "departments.attr_indian_railways_logo",
+      "val": "Indian Railways Logo"
+    },
+    {
+      "key": "departments.attr_select_hindi_language",
+      "val": "Select Hindi language"
+    },
+    {
+      "key": "departments.attr_select_english_language",
+      "val": "Select English language"
+    },
+    {
+      "key": "departments.attr_language_selector",
+      "val": "Language Selector"
+    },
+    {
+      "key": "downloads.active_tenders",
+      "val": "Active Tenders"
+    },
+    {
+      "key": "downloads.attr_breadcrumb",
+      "val": "breadcrumb"
+    },
+    {
+      "key": "downloads.attr_indian_railways_logo",
+      "val": "Indian Railways Logo"
+    },
+    {
+      "key": "downloads.attr_select_hindi_language",
+      "val": "Select Hindi language"
+    },
+    {
+      "key": "downloads.attr_select_english_language",
+      "val": "Select English language"
+    },
+    {
+      "key": "downloads.attr_language_selector",
+      "val": "Language Selector"
+    },
+    {
+      "key": "gallery.active_tenders",
+      "val": "Active Tenders"
+    },
+    {
+      "key": "gallery.attr_youtube_video_player",
+      "val": "YouTube video player"
+    },
+    {
+      "key": "gallery.attr_close",
+      "val": "Close"
+    },
+    {
+      "key": "gallery.blw_corporate_video",
+      "val": "BLW Corporate Video"
+    },
+    {
+      "key": "gallery.attr_preview_frame",
+      "val": "Preview Frame"
+    },
+    {
+      "key": "gallery.video_showcase",
+      "val": "Video Showcase"
+    },
+    {
+      "key": "gallery.view_large",
+      "val": "View Large"
+    },
+    {
+      "key": "gallery.wag_9_freight_engine",
+      "val": "WAG-9 Freight Engine"
+    },
+    {
+      "key": "gallery.transformer_assembly_track",
+      "val": "Transformer Assembly track"
+    },
+    {
+      "key": "gallery.locomotive_dispatch_yard",
+      "val": "Locomotive Dispatch Yard"
+    },
+    {
+      "key": "gallery.cnc_lathe_shop",
+      "val": "CNC Lathe Shop"
+    },
+    {
+      "key": "gallery.driver_cabin_console",
+      "val": "Driver Cabin Console"
+    },
+    {
+      "key": "gallery.axle_assembly_shop",
+      "val": "Axle Assembly Shop"
+    },
+    {
+      "key": "gallery.photo_archives",
+      "val": "Photo Archives"
+    },
+    {
+      "key": "gallery.room",
+      "val": "Room"
+    },
+    {
+      "key": "gallery.attr_breadcrumb",
+      "val": "breadcrumb"
+    },
+    {
+      "key": "gallery.press_releases",
+      "val": "Press Releases"
+    },
+    {
+      "key": "gallery.attr_indian_railways_logo",
+      "val": "Indian Railways Logo"
+    },
+    {
+      "key": "gallery.attr_select_hindi_language",
+      "val": "Select Hindi language"
+    },
+    {
+      "key": "gallery.attr_select_english_language",
+      "val": "Select English language"
+    },
+    {
+      "key": "gallery.attr_language_selector",
+      "val": "Language Selector"
+    },
+    {
+      "key": "index.active_tenders",
+      "val": "Active Tenders"
+    },
+    {
+      "key": "index.attr_youtube_video_player",
+      "val": "YouTube video player"
+    },
+    {
+      "key": "index.attr_close",
+      "val": "Close"
+    },
+    {
+      "key": "index.attr_play_corporate_video",
+      "val": "Play Corporate Video"
+    },
+    {
+      "key": "index.attr_video_playback_preview",
+      "val": "Video Playback preview"
+    },
+    {
+      "key": "common.new",
+      "val": "NEW"
+    },
+    {
+      "key": "index.tender_reference_blw_2026_mech_04",
+      "val": "Tender Reference: BLW-2026-MECH-04"
+    },
+    {
+      "key": "index.attr_pause_automatic_slider",
+      "val": "Pause automatic slider"
+    },
+    {
+      "key": "index.attr_submit_search",
+      "val": "Submit Search"
+    },
+    {
+      "key": "index.attr_toggle_navigation",
+      "val": "Toggle navigation"
+    },
+    {
+      "key": "index.attr_indian_railways_logo",
+      "val": "Indian Railways Logo"
+    },
+    {
+      "key": "index.attr_select_hindi_language",
+      "val": "Select Hindi language"
+    },
+    {
+      "key": "index.attr_select_english_language",
+      "val": "Select English language"
+    },
+    {
+      "key": "index.attr_language_selector",
+      "val": "Language Selector"
+    },
+    {
+      "key": "news.active_tenders",
+      "val": "Active Tenders"
+    },
+    {
+      "key": "common.close",
+      "val": "Close"
+    },
+    {
+      "key": "news.news_title",
+      "val": "News Title"
+    },
+    {
+      "key": "news.date",
+      "val": "Date"
+    },
+    {
+      "key": "news.attr_close",
+      "val": "Close"
+    },
+    {
+      "key": "news.next",
+      "val": "Next"
+    },
+    {
+      "key": "news.previous",
+      "val": "Previous"
+    },
+    {
+      "key": "news.attr_news_navigation",
+      "val": "News navigation"
+    },
+    {
+      "key": "news.read_press_release",
+      "val": "Read Press Release"
+    },
+    {
+      "key": "news.varanasi_up",
+      "val": "Varanasi, UP"
+    },
+    {
+      "key": "news.safety_quality",
+      "val": "Safety & Quality"
+    },
+    {
+      "key": "news.production",
+      "val": "Production"
+    },
+    {
+      "key": "news.official_announcements",
+      "val": "Official Announcements"
+    },
+    {
+      "key": "news.releases",
+      "val": "Releases"
+    },
+    {
+      "key": "news.attr_breadcrumb",
+      "val": "breadcrumb"
+    },
+    {
+      "key": "news.press_releases",
+      "val": "Press Releases"
+    },
+    {
+      "key": "news.attr_indian_railways_logo",
+      "val": "Indian Railways Logo"
+    },
+    {
+      "key": "news.attr_select_hindi_language",
+      "val": "Select Hindi language"
+    },
+    {
+      "key": "news.attr_select_english_language",
+      "val": "Select English language"
+    },
+    {
+      "key": "news.attr_language_selector",
+      "val": "Language Selector"
+    },
+    {
+      "key": "organization.ministry_site",
+      "val": "Ministry Site"
+    },
+    {
+      "key": "organization.active_tenders",
+      "val": "Active Tenders"
+    },
+    {
+      "key": "organization.shri_alok_johri",
+      "val": "Shri Alok Johri"
+    },
+    {
+      "key": "organization.rti_officers_directory",
+      "val": "RTI Officers Directory"
+    },
+    {
+      "key": "organization.cpo_blw_railnet_gov_in",
+      "val": "cpo@blw.railnet.gov.in"
+    },
+    {
+      "key": "organization.pcpo",
+      "val": "PCPO"
+    },
+    {
+      "key": "organization.fa_blw_railnet_gov_in",
+      "val": "fa@blw.railnet.gov.in"
+    },
+    {
+      "key": "organization.shri_vineet_kumar",
+      "val": "Shri Vineet Kumar"
+    },
+    {
+      "key": "organization.pfa",
+      "val": "PFA"
+    },
+    {
+      "key": "organization.principal_financial_advisor",
+      "val": "(Principal Financial Advisor)"
+    },
+    {
+      "key": "organization.pcmm_blw_railnet_gov_in",
+      "val": "pcmm@blw.railnet.gov.in"
+    },
+    {
+      "key": "organization.smt_anita_sharma",
+      "val": "Smt. Anita Sharma"
+    },
+    {
+      "key": "organization.pcmm",
+      "val": "PCMM"
+    },
+    {
+      "key": "organization.pcee_blw_railnet_gov_in",
+      "val": "pcee@blw.railnet.gov.in"
+    },
+    {
+      "key": "organization.pcee",
+      "val": "PCEE"
+    },
+    {
+      "key": "organization.pcme_blw_railnet_gov_in",
+      "val": "pcme@blw.railnet.gov.in"
+    },
+    {
+      "key": "organization.pcme",
+      "val": "PCME"
+    },
+    {
+      "key": "organization.department",
+      "val": "Department"
+    },
+    {
+      "key": "organization.gm_blw_railnet_gov_in",
+      "val": "gm@blw.railnet.gov.in"
+    },
+    {
+      "key": "organization.general_manager_blw",
+      "val": "General Manager, BLW"
+    },
+    {
+      "key": "organization.shri_ashish_kumar",
+      "val": "Shri Ashish Kumar"
+    },
+    {
+      "key": "organization.leadership_desk",
+      "val": "Leadership Desk"
+    },
+    {
+      "key": "organization.attr_breadcrumb",
+      "val": "breadcrumb"
+    },
+    {
+      "key": "organization.press_releases",
+      "val": "Press Releases"
+    },
+    {
+      "key": "organization.attr_indian_railways_logo",
+      "val": "Indian Railways Logo"
+    },
+    {
+      "key": "organization.attr_select_hindi_language",
+      "val": "Select Hindi language"
+    },
+    {
+      "key": "organization.attr_select_english_language",
+      "val": "Select English language"
+    },
+    {
+      "key": "organization.attr_language_selector",
+      "val": "Language Selector"
+    },
+    {
+      "key": "recruitment.active_tenders",
+      "val": "Active Tenders"
+    },
+    {
+      "key": "recruitment.attr_close",
+      "val": "Close"
+    },
+    {
+      "key": "recruitment.advt_no_blw_sports_2026_01",
+      "val": "Advt No: BLW-SPORTS-2026-01"
+    },
+    {
+      "key": "recruitment.sports_quota_selections",
+      "val": "Sports Quota Selections"
+    },
+    {
+      "key": "recruitment.advt_no_blw_je_mech_2026_09",
+      "val": "Advt No: BLW-JE-MECH-2026-09"
+    },
+    {
+      "key": "recruitment.advt_no_blw_apprentice_2026_03",
+      "val": "Advt No: BLW-APPRENTICE-2026-03"
+    },
+    {
+      "key": "recruitment.attr_breadcrumb",
+      "val": "breadcrumb"
+    },
+    {
+      "key": "recruitment.attr_indian_railways_logo",
+      "val": "Indian Railways Logo"
+    },
+    {
+      "key": "recruitment.attr_select_hindi_language",
+      "val": "Select Hindi language"
+    },
+    {
+      "key": "recruitment.attr_select_english_language",
+      "val": "Select English language"
+    },
+    {
+      "key": "recruitment.attr_language_selector",
+      "val": "Language Selector"
+    },
+    {
+      "key": "tender-details.attr_t_common_download_pdf_download_document",
+      "val": "${t('common.download_pdf', 'Download Document')}"
+    },
+    {
+      "key": "tender-details.pdf_doc_size",
+      "val": "PDF (${doc.size})"
+    },
+    {
+      "key": "tender-details.attr_doc_name",
+      "val": "${doc.name}"
+    },
+    {
+      "key": "tender-details.doc_name",
+      "val": "${doc.name}"
+    },
+    {
+      "key": "tender-details.active_tenders",
+      "val": "Active Tenders"
+    },
+    {
+      "key": "tender-details.4_2_crores",
+      "val": "₹ 4.2 Crores"
+    },
+    {
+      "key": "tender-details.reference_blw_2026_mech_04",
+      "val": "Reference: BLW-2026-MECH-04"
+    },
+    {
+      "key": "tender-details.tender_details",
+      "val": "Tender Details"
+    },
+    {
+      "key": "tender-details.attr_breadcrumb",
+      "val": "breadcrumb"
+    },
+    {
+      "key": "tender-details.attr_indian_railways_logo",
+      "val": "Indian Railways Logo"
+    },
+    {
+      "key": "tender-details.attr_select_hindi_language",
+      "val": "Select Hindi language"
+    },
+    {
+      "key": "tender-details.attr_select_english_language",
+      "val": "Select English language"
+    },
+    {
+      "key": "tender-details.attr_language_selector",
+      "val": "Language Selector"
+    },
+    {
+      "key": "tenders.active_tenders",
+      "val": "Active Tenders"
+    },
+    {
+      "key": "tenders.attr_tenders_navigation",
+      "val": "Tenders navigation"
+    },
+    {
+      "key": "tenders.blw_2026_mech_03",
+      "val": "BLW-2026-MECH-03"
+    },
+    {
+      "key": "tenders.blw_2026_civil_09",
+      "val": "BLW-2026-CIVIL-09"
+    },
+    {
+      "key": "tenders.blw_2026_stores_11",
+      "val": "BLW-2026-STORES-11"
+    },
+    {
+      "key": "tenders.blw_2026_elec_12",
+      "val": "BLW-2026-ELEC-12"
+    },
+    {
+      "key": "tenders.blw_2026_mech_04",
+      "val": "BLW-2026-MECH-04"
+    },
+    {
+      "key": "tenders.attr_reset_filters",
+      "val": "Reset Filters"
+    },
+    {
+      "key": "tenders.active_e_tenders",
+      "val": "Active E-Tenders"
+    },
+    {
+      "key": "tenders.attr_breadcrumb",
+      "val": "breadcrumb"
+    },
+    {
+      "key": "tenders.attr_indian_railways_logo",
+      "val": "Indian Railways Logo"
+    },
+    {
+      "key": "tenders.attr_select_hindi_language",
+      "val": "Select Hindi language"
+    },
+    {
+      "key": "tenders.attr_select_english_language",
+      "val": "Select English language"
+    },
+    {
+      "key": "tenders.attr_language_selector",
+      "val": "Language Selector"
+    }
+  ],
+  "sentences": [
+    {
+      "key": "404.attr_cris_and_sms_inquiry_logo",
+      "val": "CRIS and SMS Inquiry Logo"
+    },
+    {
+      "key": "404.attr_ministry_of_railways_portal",
+      "val": "Ministry of Railways Portal"
+    },
+    {
+      "key": "404.back_to_safety_home",
+      "val": "Back to Safety (Home)"
+    },
+    {
+      "key": "404.you_appear_to_have_wandered_off_the_main_line",
+      "val": "You appear to have wandered off the main line. The page you are requesting does not exist, has been decoupled, or shifted to another section."
+    },
+    {
+      "key": "404.signal_set_to_red_track_blocked",
+      "val": "Signal Set to Red: Track Blocked"
+    },
+    {
+      "key": "404.attr_national_emblem_of_india",
+      "val": "National Emblem of India"
+    },
+    {
+      "key": "common.skip_to_content",
+      "val": "Skip to Main Content"
+    },
+    {
+      "key": "404.404_signal_red_banaras_locomotive_works_india",
+      "val": "404 Signal Red | Banaras Locomotive Works | Indian Railways"
+    },
+    {
+      "key": "about.attr_cris_and_sms_inquiry_logo",
+      "val": "CRIS and SMS Inquiry Logo"
+    },
+    {
+      "key": "about.attr_ministry_of_railways_portal",
+      "val": "Ministry of Railways Portal"
+    },
+    {
+      "key": "about.conversion_to_electric_traction",
+      "val": "Conversion to Electric Traction"
+    },
+    {
+      "key": "about.the_first_dlw_assembled_diesel_locomotive_wdm",
+      "val": "The first DLW assembled diesel locomotive (WDM-2) was commissioned and flagged off by the Hon'ble Prime Minister Lal Bahadur Shastri."
+    },
+    {
+      "key": "about.first_loco_rolled_out",
+      "val": "First Loco Rolled Out"
+    },
+    {
+      "key": "about.the_foundation_stone_of_diesel_locomotive_wor",
+      "val": "The foundation stone of Diesel Locomotive Works (DLW) was laid in Varanasi to assemble diesel-electric locomotives in collaboration with ALCO, USA."
+    },
+    {
+      "key": "about.a_timeline_highlighting_the_growth_of_varanas",
+      "val": "A timeline highlighting the growth of Varanasi's premier production hub"
+    },
+    {
+      "key": "about.attr_dlw_heritage_logo_banner",
+      "val": "DLW Heritage Logo Banner"
+    },
+    {
+      "key": "about.attr_national_emblem_of_india",
+      "val": "National Emblem of India"
+    },
+    {
+      "key": "about.about_us_banaras_locomotive_works_indian_rail",
+      "val": "About Us | Banaras Locomotive Works | Indian Railways"
+    },
+    {
+      "key": "contact.attr_cris_and_sms_inquiry_logo",
+      "val": "CRIS and SMS Inquiry Logo"
+    },
+    {
+      "key": "contact.attr_ministry_of_railways_portal",
+      "val": "Ministry of Railways Portal"
+    },
+    {
+      "key": "contact.faq_general_support",
+      "val": "FAQ & General Support"
+    },
+    {
+      "key": "contact.banaras_locomotive_works_campus",
+      "val": "Banaras Locomotive Works Campus,"
+    },
+    {
+      "key": "contact.varanasi_uttar_pradesh_india_221004",
+      "val": "Varanasi, Uttar Pradesh, India - 221004"
+    },
+    {
+      "key": "contact.attr_national_emblem_of_india",
+      "val": "National Emblem of India"
+    },
+    {
+      "key": "contact.contact_us_banaras_locomotive_works_indian_ra",
+      "val": "Contact Us | Banaras Locomotive Works | Indian Railways"
+    },
+    {
+      "key": "department-details.t_news_lbl_pub_uploaded_file_date_t_tender_de",
+      "val": "${t('news.lbl_pub', 'Uploaded')}: ${file.date} | ${t('tender_details.lbl_value', 'Size')}: ${file.size}"
+    },
+    {
+      "key": "department-details.attr_cris_and_sms_inquiry_logo",
+      "val": "CRIS and SMS Inquiry Logo"
+    },
+    {
+      "key": "department-details.attr_ministry_of_railways_portal",
+      "val": "Ministry of Railways Portal"
+    },
+    {
+      "key": "department-details.the_central_shop_floor_core_of_blw_driving_bo",
+      "val": "The central shop floor core of BLW, driving bogie assemblies, engine conversions, and frame fabrications."
+    },
+    {
+      "key": "department-details.attr_national_emblem_of_india",
+      "val": "National Emblem of India"
+    },
+    {
+      "key": "department-details.document_addeventlistener_domcontentloaded_fu",
+      "val": "document.addEventListener('DOMContentLoaded', function() {\n      \n      function t(key, defVal) {\n        return (window.i18next && i18next.isInitialized) ? i18next.t(key) : defVal;\n      }\n\n      function renderDepartmentDetails() {\n        const urlParams = new URLSearchParams(window.location.search);\n        const deptId = urlParams.get('dept') || 'mechanical';\n\n        const validDepts = ['mechanical', 'electrical', 'stores', 'civil', 'accounts', 'personnel'];\n        const keyId = validDepts.includes(deptId) ? deptId : 'generic';\n\n        // Fetch translations\n        const title = t(`department_details.${keyId}.title`, keyId.charAt(0).toUpperCase() + keyId.slice(1) + ' Department');\n        const subtitle = t(`common.${keyId === 'stores' ? 'specifications' : keyId === 'mechanical' ? 'mech_shops' : keyId === 'electrical' ? 'elec_assembly' : 'overview'}`, 'Overview & Mission');\n        const lead = t(`department_details.${keyId}.lead`, 'Department overview profile details.');\n\n        // Update titles\n        document.getElementById('breadcrumb-current').innerText = title;\n        document.getElementById('breadcrumb-current').setAttribute('data-i18n', `department_details.${keyId}.title`);\n        document.title = `${title} | Banaras Locomotive Works | Indian Railways`;\n        \n        document.getElementById('dept-title').innerText = title;\n        document.getElementById('dept-subtitle').innerText = subtitle;\n        document.getElementById('dept-lead').innerText = lead;\n\n        // Injected Responsibilities\n        const responsibilities = [];\n        if (keyId === 'mechanical') {\n          responsibilities.push(\n            t('department_details.mechanical.resp_1', \"Heavy fabrication and assembly of WAP-7/WAG-9 standard locomotive chassis plates.\"),\n            t('department_details.mechanical.resp_2', \"Machining axles, wheel profile grinding, and structural alignment checks.\"),\n            t('department_details.mechanical.resp_3', \"Complete manufacturing of underframe steel sheets and pilot cabin shells.\"),\n            t('department_details.mechanical.resp_4', \"Transition engineering from vintage diesel frames to modern high-horsepower electric engines.\"),\n            t('department_details.mechanical.resp_5', \"Implementing strict OHSAS safety benchmarks on the primary assembly line track.\")\n          );\n        } else if (keyId === 'electrical') {\n          responsibilities.push(\n            t('department_details.electrical.resp_1', \"Installing high-capacity traction motors (3-Phase AC motor technology).\"),\n            t('department_details.electrical.resp_2', \"Completing locomotive control console wiring, safety circuit fuses, and indicator gauges.\"),\n            t('department_details.electrical.resp_3', \"Testing pantograph systems and auxiliary cooling blower fans.\"),\n            t('department_details.electrical.resp_4', \"Quality surveillance of electrical cable insulation, traction transformers, and switches.\"),\n            t('department_details.electrical.resp_5', \"Static test runs of fully assembled engines under high-tension power tracks.\")\n          );\n        } else if (keyId === 'stores') {\n          responsibilities.push(\n            t('department_details.stores.resp_1', \"Ensuring constant supply flow of raw metal sheets, cables, and mechanical spares.\"),\n            t('department_details.stores.resp_2', \"Operating five centralized warehouses with computerized inventory software.\"),\n            t('department_details.stores.resp_3', \"Hosting and auditing e-bidding processes on the IREPS portal.\"),\n            t('department_details.stores.resp_4', \"Reviewing vendor applications, registration certificates, and quality approvals.\"),\n            t('department_details.stores.resp_5', \"Surplus disposal, scrap locomotive metal auctions, and environmental audits.\")\n          );\n        } else if (keyId === 'civil') {\n          responsibilities.push(\n            t('department_details.civil.resp_1', \"Structural design, factory expansion layouts, and workshop construction management.\"),\n            t('department_details.civil.resp_2', \"Maintenance of campus perimeter walls, rail tracks, and test runways.\"),\n            t('department_details.civil.resp_3', \"Managing employee housing colonies, water supply systems, and campus landscaping.\")\n          );\n        } else if (keyId === 'accounts') {\n          responsibilities.push(\n            t('department_details.accounts.resp_1', \"Auditing departmental budgets, capital expenditure accounts, and bills.\"),\n            t('department_details.accounts.resp_2', \"Distributing payroll files, employee benefits, and retirement pensions.\"),\n            t('department_details.accounts.resp_3', \"Handling government tax filings, GST returns, and railway revenue reports.\")\n          );\n        } else if (keyId === 'personnel') {\n          responsibilities.push(\n            t('department_details.personnel.resp_1', \"Managing employee recruitment, trade apprentice registrations, and placements.\"),\n            t('department_details.personnel.resp_2', \"Surveillance of workplace benefits, staff unions, and medical welfare.\"),\n            t('department_details.personnel.resp_3', \"Conducting skill training, performance appraisals, and promotions.\")\n          );\n        } else {\n          responsibilities.push(\n            t('department_details.generic.resp_1', \"General administrative support and operations coordination.\"),\n            t('department_details.generic.resp_2', \"Inter-departmental liaison and correspondence files.\")\n          );\n        }\n\n        const respContainer = document.getElementById('dept-responsibilities');\n        respContainer.innerHTML = '';\n        responsibilities.forEach(item = {\n          respContainer.innerHTML += `"
+    },
+    {
+      "key": "department-details.injected_downloads_const_downloads_if_keyid_m",
+      "val": "`;\n        });\n\n        // Injected Downloads\n        const downloads = [];\n        if (keyId === 'mechanical') {\n          downloads.push(\n            { title: t('department_details.mechanical.doc1', \"BLW Quality Manual - Mechanical Fabrications Vol 4\"), size: \"1.8 MB\", date: \"12 May 2026\" },\n            { title: t('department_details.mechanical.doc2', \"Standard Bogie Axle Wheel grinding guidelines 2026\"), size: \"952 KB\", date: \"02 Feb 2026\" }\n          );\n        } else if (keyId === 'electrical') {\n          downloads.push(\n            { title: t('department_details.electrical.doc1', \"Maintenance Manual for 3-Phase AC Traction Motors\"), size: \"2.4 MB\", date: \"20 Jun 2026\" },\n            { title: t('department_details.electrical.doc2', \"Electrical Safety guidelines for High Voltage locomotive cabs\"), size: \"1.1 MB\", date: \"05 Jan 2026\" }\n          );\n        } else if (keyId === 'stores') {\n          downloads.push(\n            { title: t('department_details.stores.doc1', \"Standard Vendor Registration Rules & Checklist 2026\"), size: \"640 KB\", date: \"14 Jul 2026\" },\n            { title: t('department_details.stores.doc2', \"General bidding terms and tender document regulations\"), size: \"1.4 MB\", date: \"30 May 2026\" }\n          );\n        } else if (keyId === 'civil') {\n          downloads.push(\n            { title: t('department_details.civil.doc1', \"Structural Safety & Workshop Design Guidelines 2026\"), size: \"1.8 MB\", date: \"10 Mar 2026\" },\n            { title: t('department_details.civil.doc2', \"BLW Campus water-harvesting layout specifications\"), size: \"900 KB\", date: \"15 Jan 2026\" }\n          );\n        } else if (keyId === 'accounts') {\n          downloads.push(\n            { title: t('department_details.accounts.doc1', \"Annual Production Cost Sheet (FY 2025-26)\"), size: \"4.1 MB\", date: \"15 Jun 2026\" },\n            { title: t('department_details.accounts.doc2', \"Staff Welfare Benefit Scheme Application Sheet\"), size: \"382 KB\", date: \"18 May 2026\" }\n          );\n        } else if (keyId === 'personnel') {\n          downloads.push(\n            { title: t('department_details.personnel.doc1', \"Human Resource Management Rules Handbook 2026\"), size: \"2.5 MB\", date: \"11 Feb 2026\" },\n            { title: t('department_details.personnel.doc2', \"Trade Apprentice Selection Eligibility Criteria\"), size: \"850 KB\", date: \"30 May 2026\" }\n          );\n        } else {\n          downloads.push(\n            { title: t('department_details.generic.doc1', \"General Department circular sheet\"), size: \"500 KB\", date: \"01 Jan 2026\" }\n          );\n        }\n\n        const downContainer = document.getElementById('dept-downloads');\n        downContainer.innerHTML = '';\n        downloads.forEach(file = {\n          downContainer.innerHTML += `"
+    },
+    {
+      "key": "department-details.injected_officers_const_officers_if_keyid_mec",
+      "val": "`;\n        });\n\n        // Injected Officers\n        const officers = [];\n        if (keyId === 'mechanical') {\n          officers.push(\n            { name: \"Shri R. K. Gupta\", title: t('organization.officers.o1_desg', \"Principal Chief Mechanical Engineer\"), tel: \"+91-542-2642402\", email: \"pcme@blw.railnet.gov.in\" },\n            { name: \"Shri V. K. Dwivedi\", title: t('organization.officers.mech_head_title', \"Chief Design Engineer (Mech)\"), tel: \"+91-542-2642451\", email: \"cde@blw.railnet.gov.in\" }\n          );\n        } else if (keyId === 'electrical') {\n          officers.push(\n            { name: \"Shri S. K. Maurya\", title: t('organization.officers.o2_desg', \"Principal Chief Electrical Engineer\"), tel: \"+91-542-2642404\", email: \"pcee@blw.railnet.gov.in\" },\n            { name: \"Shri M. K. Sen\", title: t('organization.officers.elec_head_title', \"Chief Traction Engineer (Elec)\"), tel: \"+91-542-2642460\", email: \"cte@blw.railnet.gov.in\" }\n          );\n        } else if (keyId === 'stores') {\n          officers.push(\n            { name: \"Smt. Anita Sharma\", title: t('organization.officers.o4_desg', \"Principal Chief Materials Manager\"), tel: \"+91-542-2642406\", email: \"pcmm@blw.railnet.gov.in\" }\n          );\n        } else if (keyId === 'civil') {\n          officers.push(\n            { name: \"Shri S. K. Singh\", title: t('organization.officers.o3_desg', \"Principal Chief Engineer\"), tel: \"+91-542-2642405\", email: \"pce@blw.railnet.gov.in\" }\n          );\n        } else if (keyId === 'accounts') {\n          officers.push(\n            { name: \"Shri A. K. Mital\", title: t('organization.officers.o5_desg', \"Principal Financial Adviser\"), tel: \"+91-542-2642408\", email: \"pfa@blw.railnet.gov.in\" }\n          );\n        } else if (keyId === 'personnel') {\n          officers.push(\n            { name: \"Shri P. K. Saxena\", title: t('organization.officers.o6_desg', \"Principal Chief Personnel Officer\"), tel: \"+91-542-2642407\", email: \"pcpo@blw.railnet.gov.in\" }\n          );\n        } else {\n          officers.push(\n            { name: \"General Administration Office\", title: t('organization.officers.o1_desg', \"Principal Officer\"), tel: \"+91-542-2642555\", email: \"info@blw.railnet.gov.in\" }\n          );\n        }\n\n        const offContainer = document.getElementById('dept-officers');\n        offContainer.innerHTML = '';\n        officers.forEach((off, idx) = {\n          if (idx  0) offContainer.innerHTML += '"
+    },
+    {
+      "key": "department-details.offcontainer_innerhtml",
+      "val": "';\n          offContainer.innerHTML += `"
+    },
+    {
+      "key": "department-details.initial_execution_settimeout_renderdepartment",
+      "val": "`;\n        });\n      }\n\n      // Initial execution\n      setTimeout(renderDepartmentDetails, 100);\n\n      // Listen for language changes to re-render\n      window.addEventListener('languageChanged', renderDepartmentDetails);\n\n      // 4. Smooth Transition (Remove loader skeleton)\n      setTimeout(function() {\n        document.getElementById('skeleton-loader-view').style.display = 'none';\n        document.getElementById('dynamic-dept-content').style.display = 'block';\n        \n        // Trigger AOS fresh scroll checking\n        if (typeof AOS !== 'undefined') {\n          AOS.refresh();\n        }\n      }, 600);\n    });"
+    },
+    {
+      "key": "department-details.department_details_banaras_locomotive_works_i",
+      "val": "Department Details | Banaras Locomotive Works | Indian Railways"
+    },
+    {
+      "key": "departments.attr_cris_and_sms_inquiry_logo",
+      "val": "CRIS and SMS Inquiry Logo"
+    },
+    {
+      "key": "departments.attr_ministry_of_railways_portal",
+      "val": "Ministry of Railways Portal"
+    },
+    {
+      "key": "departments.attr_national_emblem_of_india",
+      "val": "National Emblem of India"
+    },
+    {
+      "key": "departments.departments_banaras_locomotive_works_indian_r",
+      "val": "Departments | Banaras Locomotive Works | Indian Railways"
+    },
+    {
+      "key": "downloads.attr_cris_and_sms_inquiry_logo",
+      "val": "CRIS and SMS Inquiry Logo"
+    },
+    {
+      "key": "downloads.attr_ministry_of_railways_portal",
+      "val": "Ministry of Railways Portal"
+    },
+    {
+      "key": "downloads.attr_national_emblem_of_india",
+      "val": "National Emblem of India"
+    },
+    {
+      "key": "downloads.document_downloads_banaras_locomotive_works_i",
+      "val": "Document Downloads | Banaras Locomotive Works | Indian Railways"
+    },
+    {
+      "key": "gallery.attr_cris_and_sms_inquiry_logo",
+      "val": "CRIS and SMS Inquiry Logo"
+    },
+    {
+      "key": "gallery.attr_ministry_of_railways_portal",
+      "val": "Ministry of Railways Portal"
+    },
+    {
+      "key": "gallery.raw_test_tracks_telemetry_recordings_of_the_w",
+      "val": "Raw test tracks telemetry recordings of the WAG-9 electric class engines undergoing high torque tests."
+    },
+    {
+      "key": "gallery.heavy_freight_loco_test_runs",
+      "val": "Heavy Freight Loco Test Runs"
+    },
+    {
+      "key": "gallery.attr_play_corporate_video_2",
+      "val": "Play Corporate Video 2"
+    },
+    {
+      "key": "gallery.an_overview_of_assembly_track_layouts_bogie_f",
+      "val": "An overview of assembly track layouts, bogie framing shops, and testing beds (2026)."
+    },
+    {
+      "key": "gallery.blw_varanasi_corporate_video",
+      "val": "BLW Varanasi Corporate Video"
+    },
+    {
+      "key": "gallery.attr_play_corporate_video_1",
+      "val": "Play Corporate Video 1"
+    },
+    {
+      "key": "gallery.corporate_presentations_and_documentary_featu",
+      "val": "Corporate presentations and documentary features on BLW manufacturing capabilities"
+    },
+    {
+      "key": "gallery.attr_wag_9_heavy_freight_locomotive_profile",
+      "val": "WAG-9 Heavy Freight Locomotive Profile"
+    },
+    {
+      "key": "gallery.tri_color_high_power_electrical_locomotives",
+      "val": "Tri-color high power electrical locomotives"
+    },
+    {
+      "key": "gallery.attr_wag_9_class_heavy_freight_engine_profile",
+      "val": "WAG-9 class heavy freight engine profile"
+    },
+    {
+      "key": "gallery.attr_locomotive_electrical_transformer_assembly_tr",
+      "val": "Locomotive Electrical Transformer assembly track"
+    },
+    {
+      "key": "gallery.electrical_systems_fitting_in_locomotive_bays",
+      "val": "Electrical systems fitting in locomotive bays"
+    },
+    {
+      "key": "gallery.attr_high_tension_transformer_mounting_track",
+      "val": "High tension transformer mounting track"
+    },
+    {
+      "key": "gallery.attr_completed_electric_locomotive_engines_in_yard",
+      "val": "Completed Electric Locomotive Engines in Yard"
+    },
+    {
+      "key": "gallery.completed_engines_awaiting_track_commissionin",
+      "val": "Completed engines awaiting track commissioning"
+    },
+    {
+      "key": "gallery.attr_assembled_electric_train_engine_on_yard_track",
+      "val": "Assembled electric train engine on yard track"
+    },
+    {
+      "key": "gallery.attr_cnc_lathe_grinding_machinery_varanasi_works",
+      "val": "CNC Lathe Grinding Machinery Varanasi Works"
+    },
+    {
+      "key": "gallery.metal_grinding_operations_inside_mechanical_s",
+      "val": "Metal grinding operations inside mechanical shops"
+    },
+    {
+      "key": "gallery.attr_cnc_lathe_grinding_station",
+      "val": "CNC Lathe Grinding Station"
+    },
+    {
+      "key": "gallery.attr_wap_7_locomotive_driver_cabin_console",
+      "val": "WAP-7 Locomotive Driver Cabin Console"
+    },
+    {
+      "key": "gallery.modern_electronic_controls_in_wap_7",
+      "val": "Modern electronic controls in WAP-7"
+    },
+    {
+      "key": "gallery.attr_passenger_loco_driver_cabin_console",
+      "val": "Passenger Loco Driver Cabin Console"
+    },
+    {
+      "key": "gallery.attr_locomotive_axle_assembly_shop_floor_varanasi",
+      "val": "Locomotive Axle Assembly Shop Floor Varanasi"
+    },
+    {
+      "key": "gallery.high_precision_wheel_calibration_checks",
+      "val": "High-precision wheel calibration checks"
+    },
+    {
+      "key": "gallery.attr_locomotive_axle_assembly_shop",
+      "val": "Locomotive Axle Assembly Shop"
+    },
+    {
+      "key": "gallery.high_resolution_photographic_documentation_in",
+      "val": "High-resolution photographic documentation inside manufacturing and testing floors"
+    },
+    {
+      "key": "gallery.attr_national_emblem_of_india",
+      "val": "National Emblem of India"
+    },
+    {
+      "key": "gallery.photo_video_gallery_banaras_locomotive_works_",
+      "val": "Photo & Video Gallery | Banaras Locomotive Works | Indian Railways"
+    },
+    {
+      "key": "index.attr_cris_and_sms_inquiry_logo",
+      "val": "CRIS and SMS Inquiry Logo"
+    },
+    {
+      "key": "index.attr_ministry_of_railways_portal",
+      "val": "Ministry of Railways Portal"
+    },
+    {
+      "key": "index.attr_follow_us_on_youtube",
+      "val": "Follow us on YouTube"
+    },
+    {
+      "key": "index.attr_follow_us_on_twitter",
+      "val": "Follow us on Twitter"
+    },
+    {
+      "key": "index.attr_follow_us_on_facebook",
+      "val": "Follow us on Facebook"
+    },
+    {
+      "key": "index.explore_photo_video_archives",
+      "val": "Explore Photo & Video Archives"
+    },
+    {
+      "key": "index.attr_passenger_loco_driver_cabin_console",
+      "val": "Passenger Loco Driver Cabin Console"
+    },
+    {
+      "key": "index.attr_passenger_loco_driver_cabin",
+      "val": "Passenger Loco Driver Cabin"
+    },
+    {
+      "key": "index.attr_locomotive_axle_assembly_shop",
+      "val": "Locomotive Axle Assembly Shop"
+    },
+    {
+      "key": "index.safety_quality_awards",
+      "val": "Safety & Quality Awards"
+    },
+    {
+      "key": "index.attr_national_emblem_of_india",
+      "val": "National Emblem of India"
+    },
+    {
+      "key": "index.banaras_locomotive_works_indian_railways_gove",
+      "val": "Banaras Locomotive Works | Indian Railways | Government of India"
+    },
+    {
+      "key": "news.attr_cris_and_sms_inquiry_logo",
+      "val": "CRIS and SMS Inquiry Logo"
+    },
+    {
+      "key": "news.attr_ministry_of_railways_portal",
+      "val": "Ministry of Railways Portal"
+    },
+    {
+      "key": "news.full_news_body_text",
+      "val": "Full news body text..."
+    },
+    {
+      "key": "news.banaras_locomotive_works_media_bureau",
+      "val": "Banaras Locomotive Works Media Bureau"
+    },
+    {
+      "key": "news.attr_quality_audit_concluded_successfully",
+      "val": "Quality Audit Concluded Successfully"
+    },
+    {
+      "key": "news.annual_safety_quality_audit_conducted_success",
+      "val": "Annual Safety & Quality Audit conducted successfully"
+    },
+    {
+      "key": "news.08_jul_2026",
+      "val": "08 Jul 2026 |"
+    },
+    {
+      "key": "news.attr_100th_locomotive_rolled_out",
+      "val": "100th Locomotive Rolled Out"
+    },
+    {
+      "key": "news.blw_varanasi_rolls_out_100th_locomotive_of_fy",
+      "val": "BLW Varanasi rolls out 100th Locomotive of FY 2026-27"
+    },
+    {
+      "key": "news.14_jul_2026",
+      "val": "14 Jul 2026 |"
+    },
+    {
+      "key": "news.stay_updated_with_production_achievements_dig",
+      "val": "Stay updated with production achievements, dignitary visits, and safety milestones at BLW"
+    },
+    {
+      "key": "news.attr_national_emblem_of_india",
+      "val": "National Emblem of India"
+    },
+    {
+      "key": "news.document_addeventlistener_domcontentloaded_fu",
+      "val": "document.addEventListener('DOMContentLoaded', function() {\n      const newsButtons = document.querySelectorAll('.read-news-btn');\n      \n      const modalTitle = document.getElementById('modal-news-title');\n      const modalDate = document.getElementById('modal-news-date');\n      const modalBody = document.getElementById('modal-news-body');\n\n      newsButtons.forEach(btn = {\n        btn.addEventListener('click', function() {\n          const title = this.getAttribute('data-news-title');\n          const date = this.getAttribute('data-news-date');\n          const body = this.getAttribute('data-news-body');\n\n          if (modalTitle) modalTitle.innerText = title;\n          if (modalDate) modalDate.innerText = date;\n          if (modalBody) modalBody.innerText = body;\n        });\n      });\n    });"
+    },
+    {
+      "key": "news.news_media_releases_banaras_locomotive_works_",
+      "val": "News & Media Releases | Banaras Locomotive Works | Indian Railways"
+    },
+    {
+      "key": "organization.attr_cris_and_sms_inquiry_logo",
+      "val": "CRIS and SMS Inquiry Logo"
+    },
+    {
+      "key": "organization.attr_ministry_of_railways_portal",
+      "val": "Ministry of Railways Portal"
+    },
+    {
+      "key": "organization.shri_p_c_srivastava",
+      "val": "Shri P. C. Srivastava"
+    },
+    {
+      "key": "organization.deputy_general_manager_g",
+      "val": ", Deputy General Manager (G)"
+    },
+    {
+      "key": "organization.office_tel_91_542_2642412_email_dgm_blw_railn",
+      "val": "Office Tel: +91-542-2642412 | Email: dgm@blw.railnet.gov.in"
+    },
+    {
+      "key": "organization.principal_chief_personnel_officer",
+      "val": "(Principal Chief Personnel Officer)"
+    },
+    {
+      "key": "organization.office_tel_91_542_2642410_email_cpo_blw_railn",
+      "val": "Office Tel: +91-542-2642410 | Email: cpo@blw.railnet.gov.in"
+    },
+    {
+      "key": "organization.hr_welfare_recruitment_cell",
+      "val": "HR, Welfare, Recruitment Cell"
+    },
+    {
+      "key": "organization.accounts_budgeting_cell",
+      "val": "Accounts & Budgeting Cell"
+    },
+    {
+      "key": "organization.stores_purchase_procurement",
+      "val": "Stores & Purchase Procurement"
+    },
+    {
+      "key": "organization.principal_chief_materials_manager",
+      "val": "(Principal Chief Materials Manager)"
+    },
+    {
+      "key": "organization.electrical_loco_wiring_tractions",
+      "val": "Electrical Loco Wiring & Tractions"
+    },
+    {
+      "key": "organization.shri_s_k_maurya",
+      "val": "Shri S. K. Maurya"
+    },
+    {
+      "key": "organization.principal_chief_electrical_engineer",
+      "val": "(Principal Chief Electrical Engineer)"
+    },
+    {
+      "key": "organization.mechanical_engine_design_shops",
+      "val": "Mechanical Engine Design & Shops"
+    },
+    {
+      "key": "organization.shri_r_k_gupta",
+      "val": "Shri R. K. Gupta"
+    },
+    {
+      "key": "organization.principal_chief_mechanical_engineer",
+      "val": "(Principal Chief Mechanical Engineer)"
+    },
+    {
+      "key": "organization.principal_heads_of_departments",
+      "val": "Principal Heads of Departments"
+    },
+    {
+      "key": "organization.message_from_the_gm",
+      "val": "Message from the GM"
+    },
+    {
+      "key": "organization.attr_national_emblem_of_india",
+      "val": "National Emblem of India"
+    },
+    {
+      "key": "organization.organization_leadership_banaras_locomotive_wo",
+      "val": "Organization & Leadership | Banaras Locomotive Works | Indian Railways"
+    },
+    {
+      "key": "recruitment.attr_cris_and_sms_inquiry_logo",
+      "val": "CRIS and SMS Inquiry Logo"
+    },
+    {
+      "key": "recruitment.attr_ministry_of_railways_portal",
+      "val": "Ministry of Railways Portal"
+    },
+    {
+      "key": "recruitment.apply_online_for_apprenticeships_engineering_",
+      "val": "Apply online for apprenticeships, engineering posts, and administrative positions at BLW Varanasi"
+    },
+    {
+      "key": "recruitment.active_careers_vacancies",
+      "val": "Active Careers & Vacancies"
+    },
+    {
+      "key": "recruitment.attr_national_emblem_of_india",
+      "val": "National Emblem of India"
+    },
+    {
+      "key": "recruitment.document_addeventlistener_domcontentloaded_fu",
+      "val": "document.addEventListener('DOMContentLoaded', function() {\n      const applyButtons = document.querySelectorAll('.apply-btn');\n      const jobInput = document.getElementById('apply-input-job');\n      const advtInput = document.getElementById('apply-input-advt');\n\n      applyButtons.forEach(btn = {\n        btn.addEventListener('click', function() {\n          const jobTitle = this.getAttribute('data-job-title');\n          const jobAdvt = this.getAttribute('data-job-advt');\n\n          if (jobInput) jobInput.value = jobTitle;\n          if (advtInput) advtInput.value = jobAdvt;\n        });\n      });\n    });"
+    },
+    {
+      "key": "recruitment.recruitment_center_banaras_locomotive_works_i",
+      "val": "Recruitment Center | Banaras Locomotive Works | Indian Railways"
+    },
+    {
+      "key": "tender-details.attr_cris_and_sms_inquiry_logo",
+      "val": "CRIS and SMS Inquiry Logo"
+    },
+    {
+      "key": "tender-details.attr_ministry_of_railways_portal",
+      "val": "Ministry of Railways Portal"
+    },
+    {
+      "key": "tender-details.no_corrigendum_has_been_issued_for_this_tende",
+      "val": "No corrigendum has been issued for this tender reference yet. Bidders must follow initial deadlines."
+    },
+    {
+      "key": "tender-details.30_aug_2026_15_00_hrs",
+      "val": "30 Aug 2026, 15:00 hrs"
+    },
+    {
+      "key": "tender-details.10_aug_2026_11_00_hrs_at_pcme_conference_hall",
+      "val": "10 Aug 2026, 11:00 hrs at PCME Conference Hall"
+    },
+    {
+      "key": "tender-details.mechanical_stores_loco_components",
+      "val": "Mechanical Stores (Loco Components)"
+    },
+    {
+      "key": "tender-details.supply_of_heavy_traction_cables_harnesses",
+      "val": "Supply of Heavy Traction Cables & Harnesses"
+    },
+    {
+      "key": "tender-details.attr_national_emblem_of_india",
+      "val": "National Emblem of India"
+    },
+    {
+      "key": "tender-details.document_addeventlistener_domcontentloaded_fu",
+      "val": "document.addEventListener('DOMContentLoaded', function() {\n      \n      function t(key, defVal) {\n        return (window.i18next && i18next.isInitialized) ? i18next.t(key) : defVal;\n      }\n\n      function renderTenderDetails() {\n        const urlParams = new URLSearchParams(window.location.search);\n        const tenderId = urlParams.get('id') || 'MECH-04';\n\n        const validIds = ['MECH-04', 'ELEC-12', 'STORES-11'];\n        const keyId = validIds.includes(tenderId) ? tenderId : 'MECH-04';\n\n        // Base localized items\n        const isEn = !(window.i18next && i18next.isInitialized) || i18next.language === 'en';\n\n        let title, ref, dept, cost, emd, prebid, closing, status, corrigendum, docs;\n\n        if (keyId === 'MECH-04') {\n          title = t('tender_details.mech04_title', \"Supply of Heavy Traction Cables & Harnesses\");\n          ref = \"BLW-2026-MECH-04\";\n          dept = t('departments.d1_title', \"Mechanical Department\");\n          cost = t('tenders.tender1.cost', \"₹ 4.2 Crores\");\n          emd = t('tenders.tender1.emd', \"₹ 8,40,000\");\n          prebid = isEn ? \"10 Aug 2026, 11:00 hrs at PCME Conference Hall\" : \"10 अगस्त 2026, 11:00 बजे PCME कॉन्फ्रेंस हॉल में\";\n          closing = isEn ? \"30 Aug 2026, 15:00 hrs\" : \"30 अगस्त 2026, 15:00 बजे\";\n          status = \"active\";\n          corrigendum = t('tender_details.am2_text', \"Amendment 1: EMD submission date extended by 3 days.\");\n          docs = [\n            { name: t('tender_details.doc1_name', \"Technical Specifications Spec-Mech-2026\"), size: \"842 KB\" },\n            { name: t('tender_details.doc2_name', \"Axle Cabling Design Blueprints (Drawing-04)\"), size: \"4.2 MB\" }\n          ];\n        } else if (keyId === 'ELEC-12') {\n          title = t('tender_details.elec12_title', \"Locomotive Substation Cabling Layout Work\");\n          ref = \"BLW-2026-ELEC-12\";\n          dept = t('departments.d2_title', \"Electrical Department\");\n          cost = t('tenders.tender2.cost', \"₹ 1.8 Crores\");\n          emd = t('tenders.tender2.emd', \"₹ 3,60,000\");\n          prebid = isEn ? \"08 Aug 2026, 11:00 hrs at PCEE Conference Room\" : \"08 अगस्त 2026, 11:00 बजे PCEE कॉन्फ्रेंस रूम में\";\n          closing = isEn ? \"28 Aug 2026, 15:00 hrs\" : \"28 अगस्त 2026, 15:00 बजे\";\n          status = \"active\";\n          corrigendum = t('tender_details.am1_text', \"Corrigendum 1 Issued (12 Jul 2026): Bidding deadline extended from 20th Aug to 28th Aug. Pre-bid clarification notes updated in Annexure D.\");\n          docs = [\n            { name: t('tender_details.doc3_name', \"Substation Site Layout & Cable Trench details\"), size: \"1.9 MB\" },\n            { name: t('tender_details.doc4_name', \"Bill of Quantities (BOQ-Electrical-12)\"), size: \"410 KB\" }\n          ];\n        } else {\n          title = t('tender_details.stores11_title', \"Procurement of CNC Lathe Cast Steel Axle Plates\");\n          ref = \"BLW-2026-STORES-11\";\n          dept = t('departments.d3_title', \"Stores & Procurement Department\");\n          cost = t('tenders.tender3.cost', \"₹ 7.5 Crores\");\n          emd = t('tenders.tender3.emd', \"₹ 15,00,000\");\n          prebid = isEn ? \"20 Aug 2026, 11:00 hrs at PCMM Board Room\" : \"20 अगस्त 2026, 11:00 बजे PCMM बोर्ड रूम में\";\n          closing = isEn ? \"15 Sep 2026, 15:00 hrs\" : \"15 सितंबर 2026, 15:00 बजे\";\n          status = \"active\";\n          corrigendum = t('tender_details.corrigendum_none', \"No corrigendum has been issued for this tender reference yet. Bidders must follow initial deadlines.\");\n          docs = [\n            { name: t('tender_details.doc5_name', \"Steel Chemical Composition & Rigidity rules\"), size: \"620 KB\" },\n            { name: t('tender_details.doc6_name', \"Vendor Registration questionnaire checklist\"), size: \"380 KB\" }\n          ];\n        }\n\n        document.getElementById('breadcrumb-tender-id').innerText = ref;\n        document.title = `${t('tender_details.title_prefix', 'Tender Details:')} ${ref} | ${t('common.blw_campus', 'Banaras Locomotive Works')}`;\n        \n        document.getElementById('tender-header-title').innerText = title;\n        document.getElementById('tender-ref-no').innerText = `${t('tender_details.lbl_ref', 'Reference:')} ${ref}`;\n        document.getElementById('tender-table-dept').innerText = dept;\n        document.getElementById('tender-table-cost').innerText = cost;\n        document.getElementById('tender-table-emd').innerText = emd;\n        document.getElementById('tender-table-prebid').innerText = prebid;\n        document.getElementById('tender-table-closing').innerText = closing;\n        \n        // Corrigendum\n        document.getElementById('tender-corrigendum-text').innerText = corrigendum;\n\n        // Status Badge\n        const badge = document.getElementById('tender-status-badge');\n        if (status === 'active') {\n          badge.className = \"badge bg-success mb-2\";\n          badge.innerText = t('tenders.status_active', 'Active / Open');\n        } else {\n          badge.className = \"badge bg-danger mb-2\";\n          badge.innerText = t('tenders.status_closed', 'Closed');\n        }\n\n        // Documents Links\n        const docsContainer = document.getElementById('tender-document-links');\n        docsContainer.innerHTML = '';\n        docs.forEach(doc = {\n          docsContainer.innerHTML += `"
+    },
+    {
+      "key": "tender-details.initial_execution_settimeout_rendertenderdeta",
+      "val": "`;\n        });\n      }\n\n      // Initial execution\n      setTimeout(renderTenderDetails, 100);\n\n      // Listen for language changes to re-render\n      window.addEventListener('languageChanged', renderTenderDetails);\n\n      // Smooth Transition (Remove loader skeleton)\n      setTimeout(function() {\n        document.getElementById('skeleton-loader-view').style.display = 'none';\n        document.getElementById('dynamic-tender-content').style.display = 'block';\n        if (typeof AOS !== 'undefined') {\n          AOS.refresh();\n        }\n      }, 500);\n\n    });"
+    },
+    {
+      "key": "tender-details.tender_details_banaras_locomotive_works_india",
+      "val": "Tender Details | Banaras Locomotive Works | Indian Railways"
+    },
+    {
+      "key": "tenders.attr_cris_and_sms_inquiry_logo",
+      "val": "CRIS and SMS Inquiry Logo"
+    },
+    {
+      "key": "tenders.attr_ministry_of_railways_portal",
+      "val": "Ministry of Railways Portal"
+    },
+    {
+      "key": "tenders.search_filter_and_track_contract_opportunitie",
+      "val": "Search, filter, and track contract opportunities and procurement schedules at BLW"
+    },
+    {
+      "key": "tenders.attr_national_emblem_of_india",
+      "val": "National Emblem of India"
+    },
+    {
+      "key": "tenders.tenders_procurement_banaras_locomotive_works_",
+      "val": "Tenders & Procurement | Banaras Locomotive Works | Indian Railways"
+    }
+  ]
+}
